@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 # Sample hotel menu
 menu_items = [
-    {"name": "Chicken Biryani", "price": 12.99, "category": "Main Course"},
+    {"name": " Biryani", "price": 12.99, "category": "Main Course"},
     {"name": "Paneer Butter Masala", "price": 10.49, "category": "Main Course"},
     {"name": "Caesar Salad", "price": 6.99, "category": "Starters"},
     {"name": "Cold Coffee", "price": 3.99, "category": "Beverages"},
